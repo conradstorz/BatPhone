@@ -1,0 +1,10 @@
+[DEFAULT]
+# Whitelist loopback and your LAN (adjust the subnet!)
+ignoreip = 127.0.0.1/8 ::1 192.168.1.0/24
+
+bantime  = 1h
+findtime = 10m
+maxretry = 4
+
+# If you use UFW, uncomment the next line:
+banaction = ufw
